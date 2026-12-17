@@ -1,0 +1,11 @@
+{
+  "version": "auditoria-2026-11-23-v1",
+  "source": "notebooks/04_auditoria_independencia.ipynb, seção 6 e interpretação de 23/11/2026",
+  "scope": "Reversível: excluir somente os quatro itens de treino do cenário principal, sem alterar o corpus ou a partição original.",
+  "cases": [
+    {"train_id": "TRCIEFV149E3C9D3DE", "counterpart_id": "TRLBUYV127FA6902E5", "counterpart_split": "test", "classification": "related", "artist": "Soft Cell", "title": "Tainted Love"},
+    {"train_id": "TRYSONZ149E3C51D60", "counterpart_id": "TRBJSDA149E3148051", "counterpart_split": "val", "classification": "related", "artist": "The Beatles", "title": "Eight Days a Week"},
+    {"train_id": "TRLHPPM149E3A84557", "counterpart_id": "TRVPFJM127F742B88C", "counterpart_split": "val", "classification": "inconclusive", "artist": "ABBA", "title": "Fernando"},
+    {"train_id": "TRRXPRH127F7A961D2", "counterpart_id": "TRFRRAF149E2E8F807", "counterpart_split": "val", "classification": "related", "artist": "Blondie", "title": "One Way or Another"}
+  ]
+}

@@ -1,0 +1,54 @@
+# Ambientes, caches e segredos
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Dados e artefatos locais
+datasets/
+experimentos/
+outputs/
+data/
+*.flac
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.aiff
+*.lab
+*.jams
+*.jsonl
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.log
+# Auxiliares de documentos
+*.aux
+*.bcf
+*.bbl
+*.blg
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Outros artefatos locais
+dados/
+checkpoints/
+logs/
+cache/
+.secrets/
+credentials*.json
+*token*.json
+*.pkl
+*.pickle
+*.zip

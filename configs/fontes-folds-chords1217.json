@@ -1,0 +1,308 @@
+{
+  "version": "public-splits-lock-v1",
+  "sources": [
+    {
+      "repository": "mwaseemrandhawa/ChordFormer",
+      "commit": "77bec5136503c406e34f223f2c9b013f24c80862",
+      "files": [
+        {
+          "path": "data/all_1217.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/all_1217.csv",
+          "sha256": "3d5aad60303f9eb69574ff3d88495d473fc34e277fde932755791da1ed5d1951",
+          "bytes": 23122
+        },
+        {
+          "path": "train_eval_test_split.py",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/train_eval_test_split.py",
+          "sha256": "bbd27243e59a0fa9748de1262b0cb0d079a8604d26ee51f64f509545af2402df",
+          "bytes": 1258
+        },
+        {
+          "path": "data/train00.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/train00.csv",
+          "sha256": "2185fc19d64c14657c80ad3cc09c621a2832e00518c5a22092032726da9bcbdb",
+          "bytes": 18486
+        },
+        {
+          "path": "data/test00.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/test00.csv",
+          "sha256": "68cdb9a58819bb9240157edaa942e7dbecc23d23617bf053aea582301793e184",
+          "bytes": 4635
+        },
+        {
+          "path": "data/train01.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/train01.csv",
+          "sha256": "6dd3fefa1cf4cc32dc65cc769e29e40576ed61330e32e4d8060df9b142d9389c",
+          "bytes": 18486
+        },
+        {
+          "path": "data/test01.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/test01.csv",
+          "sha256": "e6224b866e0e8f22def9a114ea9efe21d7f15bbb2dc7f56647e69a0a99f54eec",
+          "bytes": 4635
+        },
+        {
+          "path": "data/train02.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/train02.csv",
+          "sha256": "84f01e33a19ec8593259eb993c7e1f4a88b96f96972dc1891f23001a508aa181",
+          "bytes": 18505
+        },
+        {
+          "path": "data/test02.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/test02.csv",
+          "sha256": "fb1cf2963e2ba369bc31d1cda00d2dbbe8d3b8668e9d152e3f8f19609b6cec6b",
+          "bytes": 4616
+        },
+        {
+          "path": "data/train03.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/train03.csv",
+          "sha256": "f46292a43c6e38e0a3b725c64d23acb34adeb5f699be84517c781296933071b1",
+          "bytes": 18505
+        },
+        {
+          "path": "data/test03.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/test03.csv",
+          "sha256": "e01b072676f1a3caf2adfc45edba8c25140c9ef9eae43c34c1b41d434ac34f05",
+          "bytes": 4616
+        },
+        {
+          "path": "data/train04.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/train04.csv",
+          "sha256": "7e6283eea35ab845b04a73c4b6f1530943907800351670c50e24f4b64f49af7d",
+          "bytes": 18505
+        },
+        {
+          "path": "data/test04.csv",
+          "url": "https://raw.githubusercontent.com/mwaseemrandhawa/ChordFormer/77bec5136503c406e34f223f2c9b013f24c80862/data/test04.csv",
+          "sha256": "2573825fcb2f38e6257c0ca8eda64c742c13584d4eb44a63bda3c3622cf1645f",
+          "bytes": 4616
+        }
+      ],
+      "directory": "ChordFormer"
+    },
+    {
+      "repository": "music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition",
+      "commit": "481f4ce703f8822b99f4037e9104ba1760e21ea3",
+      "files": [
+        {
+          "path": "data/all_1217.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/all_1217.csv",
+          "sha256": "3d5aad60303f9eb69574ff3d88495d473fc34e277fde932755791da1ed5d1951",
+          "bytes": 23122
+        },
+        {
+          "path": "train_eval_test_split.py",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/train_eval_test_split.py",
+          "sha256": "bbd27243e59a0fa9748de1262b0cb0d079a8604d26ee51f64f509545af2402df",
+          "bytes": 1258
+        },
+        {
+          "path": "data/train00.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/train00.csv",
+          "sha256": "2185fc19d64c14657c80ad3cc09c621a2832e00518c5a22092032726da9bcbdb",
+          "bytes": 18486
+        },
+        {
+          "path": "data/test00.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/test00.csv",
+          "sha256": "68cdb9a58819bb9240157edaa942e7dbecc23d23617bf053aea582301793e184",
+          "bytes": 4635
+        },
+        {
+          "path": "data/train01.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/train01.csv",
+          "sha256": "6dd3fefa1cf4cc32dc65cc769e29e40576ed61330e32e4d8060df9b142d9389c",
+          "bytes": 18486
+        },
+        {
+          "path": "data/test01.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/test01.csv",
+          "sha256": "e6224b866e0e8f22def9a114ea9efe21d7f15bbb2dc7f56647e69a0a99f54eec",
+          "bytes": 4635
+        },
+        {
+          "path": "data/train02.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/train02.csv",
+          "sha256": "84f01e33a19ec8593259eb993c7e1f4a88b96f96972dc1891f23001a508aa181",
+          "bytes": 18505
+        },
+        {
+          "path": "data/test02.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/test02.csv",
+          "sha256": "fb1cf2963e2ba369bc31d1cda00d2dbbe8d3b8668e9d152e3f8f19609b6cec6b",
+          "bytes": 4616
+        },
+        {
+          "path": "data/train03.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/train03.csv",
+          "sha256": "f46292a43c6e38e0a3b725c64d23acb34adeb5f699be84517c781296933071b1",
+          "bytes": 18505
+        },
+        {
+          "path": "data/test03.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/test03.csv",
+          "sha256": "e01b072676f1a3caf2adfc45edba8c25140c9ef9eae43c34c1b41d434ac34f05",
+          "bytes": 4616
+        },
+        {
+          "path": "data/train04.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/train04.csv",
+          "sha256": "7e6283eea35ab845b04a73c4b6f1530943907800351670c50e24f4b64f49af7d",
+          "bytes": 18505
+        },
+        {
+          "path": "data/test04.csv",
+          "url": "https://raw.githubusercontent.com/music-x-lab/ISMIR2019-Large-Vocabulary-Chord-Recognition/481f4ce703f8822b99f4037e9104ba1760e21ea3/data/test04.csv",
+          "sha256": "2573825fcb2f38e6257c0ca8eda64c742c13584d4eb44a63bda3c3622cf1645f",
+          "bytes": 4616
+        }
+      ],
+      "directory": "ISMIR2019-Large-Vocabulary-Chord-Recognition"
+    },
+    {
+      "repository": "RLuke22/curriculum-learning-acr",
+      "commit": "7f96137906e2f50f9013eb5818d86c7784fc6a63",
+      "files": [
+        {
+          "path": "data/filename_mapping.pkl",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/filename_mapping.pkl",
+          "sha256": "3d37208fb965d7d74d85921de4230b926dd3c4ca54611a8d01200ea74fd1f3ed",
+          "bytes": 36716
+        },
+        {
+          "path": "data/artist_index.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/artist_index.csv",
+          "sha256": "e26bc1be09bce2afa813def02ea3b5a82619bb0b57c8972bf3241baf198b8881",
+          "bytes": 4974
+        },
+        {
+          "path": "data/stratify_acr_dataset.py",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratify_acr_dataset.py",
+          "sha256": "5f9a5e19b4b41c0f0b50eb80225288494e510ee0d6c2567173aea15bb6a5b9a9",
+          "bytes": 4590
+        },
+        {
+          "path": "data/humphrey_bello_folds/train00.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/train00.csv",
+          "sha256": "d721204f5cc5360cb9ac2519efb382b1b8daf446598fd1a087cf607257a37dcf",
+          "bytes": 3964
+        },
+        {
+          "path": "data/humphrey_bello_folds/test00.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/test00.csv",
+          "sha256": "5bd3102355acae606e2a4a5b5b73fef53e397699dc9719d4ab0baaee730a07dc",
+          "bytes": 1009
+        },
+        {
+          "path": "data/humphrey_bello_folds/train01.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/train01.csv",
+          "sha256": "af423fe05b01cc0c1435bbb0167089fd74d207f2b0ad83cc03e6a0b604f433d0",
+          "bytes": 3971
+        },
+        {
+          "path": "data/humphrey_bello_folds/test01.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/test01.csv",
+          "sha256": "fb41d3d02951ec2ad87c193d6708ad63d590d8ee096b0a6a668e4cc6637f4c59",
+          "bytes": 1002
+        },
+        {
+          "path": "data/humphrey_bello_folds/train02.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/train02.csv",
+          "sha256": "fb2cf935ac43c4a945f039ec7949f6f9a8f52aaeefd95eae3c01a5e9d05c1925",
+          "bytes": 3987
+        },
+        {
+          "path": "data/humphrey_bello_folds/test02.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/test02.csv",
+          "sha256": "f56e5997f1540aedeed5768afc03bec0748a651afa97645c9e4849537565aa0a",
+          "bytes": 986
+        },
+        {
+          "path": "data/humphrey_bello_folds/train03.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/train03.csv",
+          "sha256": "108211894c7ac4f0754d60ea279635e109df9c1ba4ce8d481a58f6ff59f9d960",
+          "bytes": 3988
+        },
+        {
+          "path": "data/humphrey_bello_folds/test03.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/test03.csv",
+          "sha256": "38b13e8bcbcdab6fad27cbd72b62772091c64c94ec01aa72a025edf34e2d81d9",
+          "bytes": 985
+        },
+        {
+          "path": "data/humphrey_bello_folds/train04.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/train04.csv",
+          "sha256": "65d0b0cc0f8009edf76e606a7064a4bf4caa9967a4f825e321c8decf17111d9d",
+          "bytes": 3985
+        },
+        {
+          "path": "data/humphrey_bello_folds/test04.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/humphrey_bello_folds/test04.csv",
+          "sha256": "49fada150c79b856502c8ed1106eda474609cd4b261f254a0fe65119c36afca1",
+          "bytes": 988
+        },
+        {
+          "path": "data/stratified_folds/train00.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/train00.csv",
+          "sha256": "c7ee32762170b6d88f9c76539f16163b940b3c780d1559665bc87e6ec71b1e7e",
+          "bytes": 3969
+        },
+        {
+          "path": "data/stratified_folds/test00.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/test00.csv",
+          "sha256": "3c01c09c1aa10192cd5456cf14873afb3fd5819b7e1493d4e4ecaa9a723ff2c4",
+          "bytes": 1006
+        },
+        {
+          "path": "data/stratified_folds/train01.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/train01.csv",
+          "sha256": "4ceffd41124349c89edf4225f459a65c5bfd0ac859bd52a6656d44f5bd1ec108",
+          "bytes": 3973
+        },
+        {
+          "path": "data/stratified_folds/test01.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/test01.csv",
+          "sha256": "7b92443b6189c7dd730c6dbc34c450fe6354ab03b64b0f1665e3553a04a2bda5",
+          "bytes": 1002
+        },
+        {
+          "path": "data/stratified_folds/train02.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/train02.csv",
+          "sha256": "1202a37d3527fe9229a421501103bc59df0276e26b2a3313e9b52d493fe80153",
+          "bytes": 3976
+        },
+        {
+          "path": "data/stratified_folds/test02.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/test02.csv",
+          "sha256": "4137c3c804b4a4aa87e602402cb01b3f94ecf82afa02d91f16397bbef6f78587",
+          "bytes": 999
+        },
+        {
+          "path": "data/stratified_folds/train03.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/train03.csv",
+          "sha256": "08e9500d81985d1a4764aa563e7dd5613990d7972ac701636eb4f12be775cc0c",
+          "bytes": 3991
+        },
+        {
+          "path": "data/stratified_folds/test03.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/test03.csv",
+          "sha256": "32babad2c0d7471553d1de556801f2529cef152327825dbf9890a6fe429f9801",
+          "bytes": 984
+        },
+        {
+          "path": "data/stratified_folds/train04.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/train04.csv",
+          "sha256": "fae59f262d15f488c8c72e5914ddad07acf8201ac90f0cde409a8fd89774c038",
+          "bytes": 3991
+        },
+        {
+          "path": "data/stratified_folds/test04.csv",
+          "url": "https://raw.githubusercontent.com/RLuke22/curriculum-learning-acr/7f96137906e2f50f9013eb5818d86c7784fc6a63/data/stratified_folds/test04.csv",
+          "sha256": "c988f52b682ea8b3555a129627a9e09aeef0c450feee896ae6d36d33eab82e3f",
+          "bytes": 984
+        }
+      ],
+      "directory": "curriculum-learning-acr"
+    }
+  ]
+}
